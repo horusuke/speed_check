@@ -1,0 +1,77 @@
+:root {
+  --bg-deep: #071820;
+  --bg-mid: #0c2c38;
+  --bg-soft: #123847;
+  --surface: rgba(247, 252, 255, 0.94);
+  --ink: #10232c;
+  --ink-muted: #4a6672;
+  --accent: #2eb8d9;
+  --accent-strong: #5ed0f0;
+  --accent-warm: #f07a8c;
+  --line: rgba(16, 35, 44, 0.12);
+  --shadow: 0 24px 60px rgba(4, 18, 24, 0.28);
+  --radius: 20px;
+  --font-display: 'Sora', 'Zen Kaku Gothic New', sans-serif;
+  --font-body: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 90% 60% at 10% -10%, rgba(94, 208, 240, 0.28), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(240, 122, 140, 0.18), transparent 50%),
+    linear-gradient(165deg, var(--bg-deep) 0%, var(--bg-mid) 45%, var(--bg-soft) 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image: repeating-linear-gradient(
+    -18deg,
+    transparent 0,
+    transparent 14px,
+    rgba(94, 208, 240, 0.05) 14px,
+    rgba(94, 208, 240, 0.05) 15px
+  );
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+a {
+  color: #0d7a96;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #095f75;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 3px;
+}
