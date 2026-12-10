@@ -2,7 +2,9 @@
 
 「素早さチェック」アプリ向けの利用規約 Web ページです。
 
-公開 URL（予定）: `https://horusuke.github.io/-/`
+公開 URL: `https://speedcheck-5275a.web.app/`
+
+app-ads.txt: `https://speedcheck-5275a.web.app/app-ads.txt`
 
 ## 開発
 
