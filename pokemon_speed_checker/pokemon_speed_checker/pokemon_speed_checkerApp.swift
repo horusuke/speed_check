@@ -13,7 +13,9 @@ struct pokemon_speed_checkerApp: App {
         WindowGroup {
             ContentView()
                 .task {
+                    AppReviewPrompt.recordFirstOpenDateIfNeeded()
                     await AdConsentManager.shared.gatherConsentAndStartAdsIfNeeded()
+                    await AppReviewPrompt.requestAfterLaunchIfNeeded()
                 }
         }
     }
